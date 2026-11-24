@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-11-23T13:15:58.616Z",
+  "generatedAt": "2026-11-24T13:58:45.478Z",
   "skipped": [
     {
       "repo": "thedotmack/claude-mem",
-      "commit": "29bc1cdf32aca60b3bfeec3b718d4ed6614b4f97",
+      "commit": "2c57eb156ee726c8f0f22502cc9bfcc0a8353526",
       "path": "openclaw/SKILL.md",
       "reason": "Error: Missing or invalid YAML frontmatter."
     },
     {
       "repo": "thedotmack/claude-mem",
-      "commit": "29bc1cdf32aca60b3bfeec3b718d4ed6614b4f97",
+      "commit": "2c57eb156ee726c8f0f22502cc9bfcc0a8353526",
       "path": "openclaw/skills/do/SKILL.md",
       "reason": "Error: Missing or invalid YAML frontmatter."
     },
     {
       "repo": "thedotmack/claude-mem",
-      "commit": "29bc1cdf32aca60b3bfeec3b718d4ed6614b4f97",
+      "commit": "2c57eb156ee726c8f0f22502cc9bfcc0a8353526",
       "path": "openclaw/skills/make-plan/SKILL.md",
       "reason": "Error: Missing or invalid YAML frontmatter."
     },
     {
       "repo": "paperclipai/paperclip",
-      "commit": "cb4129a918addbfd93e2fbcb361b63d42371c124",
+      "commit": "28aa32e7d7ba72d8f83c03ffd45625c096813e6b",
       "reason": "Error: Response too large"
     },
     {
@@ -31,7 +31,7 @@
     },
     {
       "repo": "code-yeongyu/oh-my-openagent",
-      "commit": "9aca04de8ce47898a5c1f7ecf51f7a5e2f9c95d0",
+      "commit": "4f576adaae1a678b634ba52709f091e02a1e029d",
       "reason": "Error: Response too large"
     }
   ],
@@ -40,18 +40,18 @@
       "label": "topic:claude-skills page 1",
       "status": "ok",
       "items": 100,
-      "totalCount": 17351
+      "totalCount": 17554
     },
     {
       "label": "topic:agent-skills page 1",
       "status": "ok",
       "items": 100,
-      "totalCount": 46498
+      "totalCount": 46915
     },
     {
       "label": "optional authenticated code search",
       "status": "failed",
-      "error": "Error: GitHub rate limit reached. Retry after 5 seconds. Cached responses remain usable."
+      "error": "Error: GitHub rate limit reached. Retry after 42 seconds. Cached responses remain usable."
     },
     {
       "label": "ComposioHQ/awesome-claude-skills/README.md",
@@ -75,13 +75,13 @@
     {
       "repo": "thedotmack/claude-mem",
       "branch": "main",
-      "commit": "29bc1cdf32aca60b3bfeec3b718d4ed6614b4f97",
+      "commit": "2c57eb156ee726c8f0f22502cc9bfcc0a8353526",
       "detected": 47
     },
     {
       "repo": "paperclipai/paperclip",
       "branch": "master",
-      "commit": "cb4129a918addbfd93e2fbcb361b63d42371c124",
+      "commit": "28aa32e7d7ba72d8f83c03ffd45625c096813e6b",
       "detected": 83
     },
     {
@@ -93,25 +93,25 @@
     {
       "repo": "Egonex-AI/Understand-Anything",
       "branch": "main",
-      "commit": "8ec75de1de8c9d2eef685d8d6cbc50782ad31fbb",
+      "commit": "5338971c07a560c5fb6b26d85ad348b01315e2da",
       "detected": 9
     },
     {
       "repo": "code-yeongyu/oh-my-openagent",
       "branch": "dev",
-      "commit": "9aca04de8ce47898a5c1f7ecf51f7a5e2f9c95d0",
+      "commit": "4f576adaae1a678b634ba52709f091e02a1e029d",
       "detected": 62
     },
     {
       "repo": "coreyhaines31/marketingskills",
       "branch": "main",
-      "commit": "5b2b400eec1e7e1cec76245a715d0b0d4fd2a9c1",
+      "commit": "8fd2fcade2fd6629026e9dfe6d133b55b36968b9",
       "detected": 53
     }
   ],
   "limitations": [
-    "topic:claude-skills page 1: 100 results in this page of 17351 matches; configured pagination is bounded (GitHub also caps each search at 1,000 results).",
-    "topic:agent-skills page 1: 100 results in this page of 46498 matches; configured pagination is bounded (GitHub also caps each search at 1,000 results).",
+    "topic:claude-skills page 1: 100 results in this page of 17554 matches; configured pagination is bounded (GitHub also caps each search at 1,000 results).",
+    "topic:agent-skills page 1: 100 results in this page of 46915 matches; configured pagination is bounded (GitHub also caps each search at 1,000 results).",
     "Repository cap 8: 202 candidates deferred. This is a bounded directory, not exhaustive GitHub coverage."
   ],
   "candidateCount": 210,
