@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T12:48:16.764Z",
+  "generatedAt": "2026-11-28T12:00:06.516Z",
   "skipped": [
     {
       "repo": "thedotmack/claude-mem",
@@ -21,17 +21,17 @@
     },
     {
       "repo": "paperclipai/paperclip",
-      "commit": "9c91c097bd161c4813cc961439bdc68694ecd511",
+      "commit": "9c1fd24642b7a3315070a123dd5f5a2696995d24",
       "reason": "Error: Response too large"
     },
     {
       "repo": "tt-a1i/archify",
-      "commit": "d6b0f71f25a3337ed2fcd09c973cacf67be7baba",
+      "commit": "b42e7d7fd769f47159b5894609b25201b4ce6064",
       "reason": "Error: Response too large"
     },
     {
       "repo": "code-yeongyu/oh-my-openagent",
-      "commit": "08eb72c819bd5d2aadce2b5f771c7ec8fb25b232",
+      "commit": "88c0460dc68c43e2446dd268b0e7d4dfd48fe2ae",
       "reason": "Error: Response too large"
     }
   ],
@@ -40,18 +40,18 @@
       "label": "topic:claude-skills page 1",
       "status": "ok",
       "items": 100,
-      "totalCount": 18274
+      "totalCount": 18429
     },
     {
       "label": "topic:agent-skills page 1",
       "status": "ok",
       "items": 100,
-      "totalCount": 48383
+      "totalCount": 48779
     },
     {
       "label": "optional authenticated code search",
       "status": "failed",
-      "error": "Error: GitHub rate limit reached. Retry after 11 seconds. Cached responses remain usable."
+      "error": "Error: GitHub rate limit reached. Retry after 7 seconds. Cached responses remain usable."
     },
     {
       "label": "ComposioHQ/awesome-claude-skills/README.md",
@@ -81,13 +81,13 @@
     {
       "repo": "paperclipai/paperclip",
       "branch": "master",
-      "commit": "9c91c097bd161c4813cc961439bdc68694ecd511",
+      "commit": "9c1fd24642b7a3315070a123dd5f5a2696995d24",
       "detected": 83
     },
     {
       "repo": "tt-a1i/archify",
       "branch": "main",
-      "commit": "d6b0f71f25a3337ed2fcd09c973cacf67be7baba",
+      "commit": "b42e7d7fd769f47159b5894609b25201b4ce6064",
       "detected": 6
     },
     {
@@ -99,7 +99,7 @@
     {
       "repo": "code-yeongyu/oh-my-openagent",
       "branch": "dev",
-      "commit": "08eb72c819bd5d2aadce2b5f771c7ec8fb25b232",
+      "commit": "88c0460dc68c43e2446dd268b0e7d4dfd48fe2ae",
       "detected": 61
     },
     {
@@ -110,8 +110,8 @@
     }
   ],
   "limitations": [
-    "topic:claude-skills page 1: 100 results in this page of 18274 matches; configured pagination is bounded (GitHub also caps each search at 1,000 results).",
-    "topic:agent-skills page 1: 100 results in this page of 48383 matches; configured pagination is bounded (GitHub also caps each search at 1,000 results).",
+    "topic:claude-skills page 1: 100 results in this page of 18429 matches; configured pagination is bounded (GitHub also caps each search at 1,000 results).",
+    "topic:agent-skills page 1: 100 results in this page of 48779 matches; configured pagination is bounded (GitHub also caps each search at 1,000 results).",
     "Repository cap 8: 202 candidates deferred. This is a bounded directory, not exhaustive GitHub coverage."
   ],
   "candidateCount": 210,
