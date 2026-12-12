@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-11T19:52:55.591Z",
+  "generatedAt": "2026-12-12T18:35:32.481Z",
   "skipped": [
     {
       "repo": "thedotmack/claude-mem",
-      "commit": "c54e4b64e93951f0a9188e7f4e26fdbd7f3eeb1b",
+      "commit": "a181a86c63800b03470a9feabd33a2e32faef99b",
       "path": "openclaw/SKILL.md",
       "reason": "Error: Missing or invalid YAML frontmatter."
     },
     {
       "repo": "thedotmack/claude-mem",
-      "commit": "c54e4b64e93951f0a9188e7f4e26fdbd7f3eeb1b",
+      "commit": "a181a86c63800b03470a9feabd33a2e32faef99b",
       "path": "openclaw/skills/do/SKILL.md",
       "reason": "Error: Missing or invalid YAML frontmatter."
     },
     {
       "repo": "thedotmack/claude-mem",
-      "commit": "c54e4b64e93951f0a9188e7f4e26fdbd7f3eeb1b",
+      "commit": "a181a86c63800b03470a9feabd33a2e32faef99b",
       "path": "openclaw/skills/make-plan/SKILL.md",
       "reason": "Error: Missing or invalid YAML frontmatter."
     },
     {
       "repo": "paperclipai/paperclip",
-      "commit": "fc09a601b1c2bc523dfef8a1bc3395b8af14aed2",
+      "commit": "07a2afcbd173d1bd2996a697580536e90f13fa29",
       "reason": "Error: Response too large"
     },
     {
       "repo": "tt-a1i/archify",
-      "commit": "0533457447cf40c351ac2a1744ab642053b88a01",
+      "commit": "e49d268e89f10970039b2e14975a2da39720fa73",
       "reason": "Error: Response too large"
     },
     {
       "repo": "code-yeongyu/oh-my-openagent",
-      "commit": "5e526f4e12a7425c866683840ca7971663ea01df",
+      "commit": "d94a2f766807fef4e47c5d6fe2b91b88f22ae1a9",
       "reason": "Error: Response too large"
     }
   ],
@@ -40,19 +40,18 @@
       "label": "topic:claude-skills page 1",
       "status": "ok",
       "items": 100,
-      "totalCount": 21342
+      "totalCount": 21536
     },
     {
       "label": "topic:agent-skills page 1",
       "status": "ok",
       "items": 100,
-      "totalCount": 57148
+      "totalCount": 57748
     },
     {
       "label": "optional authenticated code search",
-      "status": "ok",
-      "items": 100,
-      "totalCount": 6938624
+      "status": "failed",
+      "error": "Error: GitHub rate limit reached. Retry after 6 seconds. Cached responses remain usable."
     },
     {
       "label": "ComposioHQ/awesome-claude-skills/README.md",
@@ -76,31 +75,31 @@
     {
       "repo": "thedotmack/claude-mem",
       "branch": "main",
-      "commit": "c54e4b64e93951f0a9188e7f4e26fdbd7f3eeb1b",
+      "commit": "a181a86c63800b03470a9feabd33a2e32faef99b",
       "detected": 47
     },
     {
       "repo": "paperclipai/paperclip",
       "branch": "master",
-      "commit": "fc09a601b1c2bc523dfef8a1bc3395b8af14aed2",
-      "detected": 85
+      "commit": "07a2afcbd173d1bd2996a697580536e90f13fa29",
+      "detected": 87
     },
     {
       "repo": "tt-a1i/archify",
       "branch": "main",
-      "commit": "0533457447cf40c351ac2a1744ab642053b88a01",
+      "commit": "e49d268e89f10970039b2e14975a2da39720fa73",
       "detected": 6
     },
     {
       "repo": "Egonex-AI/Understand-Anything",
       "branch": "main",
-      "commit": "772c02e7e29f686adeb863a6424ad34d119bc8bc",
+      "commit": "0d4ee57b5a517e674684ed7a14e027924878b1c2",
       "detected": 9
     },
     {
       "repo": "code-yeongyu/oh-my-openagent",
       "branch": "dev",
-      "commit": "5e526f4e12a7425c866683840ca7971663ea01df",
+      "commit": "d94a2f766807fef4e47c5d6fe2b91b88f22ae1a9",
       "detected": 61
     },
     {
@@ -111,11 +110,10 @@
     }
   ],
   "limitations": [
-    "topic:claude-skills page 1: 100 results in this page of 21342 matches; configured pagination is bounded (GitHub also caps each search at 1,000 results).",
-    "topic:agent-skills page 1: 100 results in this page of 57148 matches; configured pagination is bounded (GitHub also caps each search at 1,000 results).",
-    "optional authenticated code search: 100 results in this page of 6938624 matches; configured pagination is bounded (GitHub also caps each search at 1,000 results).",
-    "Repository cap 8: 299 candidates deferred. This is a bounded directory, not exhaustive GitHub coverage."
+    "topic:claude-skills page 1: 100 results in this page of 21536 matches; configured pagination is bounded (GitHub also caps each search at 1,000 results).",
+    "topic:agent-skills page 1: 100 results in this page of 57748 matches; configured pagination is bounded (GitHub also caps each search at 1,000 results).",
+    "Repository cap 8: 200 candidates deferred. This is a bounded directory, not exhaustive GitHub coverage."
   ],
-  "candidateCount": 307,
+  "candidateCount": 208,
   "indexed": 101
 }
